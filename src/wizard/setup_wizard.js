@@ -132,7 +132,7 @@ var Wizard = function () {
     }
   
     /**
-     * Insert all setup parametrs loaded from form
+     * Insert all setup parameters loaded from form
      * @param {Object} params
      * @return {boolean}
      */
@@ -195,7 +195,7 @@ var Wizard = function () {
   }
   
   /**
-   * Creat copy of files to user folder
+   * Create copy of files to user folder
    * @param {Wiz}
    * @return {boolean}
    */

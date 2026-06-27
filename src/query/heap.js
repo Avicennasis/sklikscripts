@@ -25,7 +25,7 @@ function myFunction() {
   
   /**
    * This script needs to save loaded queries to see what's new next time.
-   * Class manage all actions associated with the SpreadSheet heap 
+   * Class manages all actions associated with the SpreadSheet heap 
    * where are previously loaded queries saved.
    * @param {ApiFolder} rFolder 
    * @param {ProblemLogger} rLogger 
@@ -64,7 +64,7 @@ function myFunction() {
           this.sheet;
   
           /**
-           * @var {String[]} - All avaliable queries from actual sheet.
+           * @var {String[]} - All available queries from actual sheet.
            */
           this.queriesList = [];
   
@@ -74,7 +74,7 @@ function myFunction() {
           this.newQueries = [];
           
           /**
-           * For new sheet automat will not send a email notification.
+           * For new sheet automatically will not send an email notification.
            * @var {Boolean} - Indicate if a sheet is a new (was added).
            */
           this.newSheet = false;

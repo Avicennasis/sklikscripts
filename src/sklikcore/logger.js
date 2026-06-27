@@ -63,7 +63,7 @@ var ProblemLogger = function (rFolder, rSetup, rEmail) {
     this.actualParagraph;
     
     /**
-     * @var {boolean} - indicate if logger have some error
+     * @var {boolean} - indicate if logger has some error
      */
     this.noErr = true;
     

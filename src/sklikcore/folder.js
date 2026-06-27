@@ -25,7 +25,7 @@ http://www.seznam.cz, or contact: https://napoveda.sklik.cz/casto-kladene-dotazy
  * Manage root file for script, load it and create new one (logs, setting, results, etc...)
  * @author Roman Stejskal
  * @version 1.0.0
- * @param {String} FolderId - ID of folder. If not setup, will be use default 
+ * @param {String} FolderId - ID of folder. If not setup, will be used as default 
  */
 
 var ApiFolder = function (FolderId) {

@@ -179,7 +179,7 @@ var FileOfSetup = function (FolderId) {
     }
   
     /**
-     * Have some setting parametrs and what to procceed its to save. 
+     * Have some setting parameters and what to proceed its to save. 
      * We dont know if already exists and need update or have no one
      * @param Object params
      */
@@ -204,7 +204,7 @@ var FileOfSetup = function (FolderId) {
     * @param {Sheet} sheet 
     * @param {String} name - name of options 
     * @param {mixed} value 
-    * @param {String} type - typ of options expect from enum (int, boolean) or will be clasificate as other 
+    * @param {String} type - type of options expect from enum (int, boolean) or will be classified as other 
     * @param {String} description - explanation what this option is (show to user in sheet) 
     * @param {number} row - set row in sheet where to save new option (or it will be used last row) 
     */
